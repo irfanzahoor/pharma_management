@@ -1,0 +1,193 @@
+{
+	"actions": [],
+	"allow_auto_repeat": 1,
+	"allow_import": 1,
+	"autoname": "naming_series:",
+	"creation": "2024-01-01 00:00:00.000000",
+	"doctype": "DocType",
+	"document_type": "Document",
+	"editable_grid": 1,
+	"engine": "InnoDB",
+	"field_order": [
+		"customer_section",
+		"naming_series",
+		"customer",
+		"transaction_date",
+		"delivery_date",
+		"company",
+		"currency",
+		"selling_price_list",
+		"pharma_section_break_sales",
+		"prescription_number",
+		"doctor_name",
+		"patient_name",
+		"pharma_column_break_sales",
+		"prescription_date",
+		"pharmacy_license",
+		"items_section",
+		"items",
+		"total_qty",
+		"net_total",
+		"grand_total",
+		"remarks"
+	],
+	"fields": [
+		{
+			"fieldname": "customer_section",
+			"fieldtype": "Section Break",
+			"label": "Customer Details"
+		},
+		{
+			"fieldname": "naming_series",
+			"fieldtype": "Select",
+			"label": "Series",
+			"options": "PHARMA-SIN-.YYYY.-",
+			"reqd": 1,
+			"set_only_once": 1
+		},
+		{
+			"fieldname": "customer",
+			"fieldtype": "Link",
+			"label": "Customer",
+			"options": "Customer",
+			"reqd": 1
+		},
+		{
+			"fieldname": "transaction_date",
+			"fieldtype": "Date",
+			"label": "Transaction Date",
+			"reqd": 1
+		},
+		{
+			"fieldname": "delivery_date",
+			"fieldtype": "Date",
+			"label": "Delivery Date"
+		},
+		{
+			"fieldname": "company",
+			"fieldtype": "Link",
+			"label": "Company",
+			"options": "Company",
+			"reqd": 1
+		},
+		{
+			"fieldname": "currency",
+			"fieldtype": "Link",
+			"label": "Currency",
+			"options": "Currency",
+			"reqd": 1
+		},
+		{
+			"fieldname": "selling_price_list",
+			"fieldtype": "Link",
+			"label": "Selling Price List",
+			"options": "Price List"
+		},
+		{
+			"fieldname": "pharma_section_break_sales",
+			"fieldtype": "Section Break",
+			"label": "Pharmaceutical Information"
+		},
+		{
+			"fieldname": "prescription_number",
+			"fieldtype": "Data",
+			"label": "Prescription Number"
+		},
+		{
+			"fieldname": "doctor_name",
+			"fieldtype": "Data",
+			"label": "Doctor Name"
+		},
+		{
+			"fieldname": "patient_name",
+			"fieldtype": "Data",
+			"label": "Patient Name"
+		},
+		{
+			"fieldname": "pharma_column_break_sales",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "prescription_date",
+			"fieldtype": "Date",
+			"label": "Prescription Date"
+		},
+		{
+			"fieldname": "pharmacy_license",
+			"fieldtype": "Data",
+			"label": "Pharmacy License"
+		},
+		{
+			"fieldname": "items_section",
+			"fieldtype": "Section Break",
+			"label": "Items"
+		},
+		{
+			"fieldname": "items",
+			"fieldtype": "Table",
+			"label": "Items",
+			"options": "Sales Invoice Item"
+		},
+		{
+			"fieldname": "total_qty",
+			"fieldtype": "Float",
+			"label": "Total Quantity",
+			"read_only": 1
+		},
+		{
+			"fieldname": "net_total",
+			"fieldtype": "Currency",
+			"label": "Net Total",
+			"read_only": 1
+		},
+		{
+			"fieldname": "grand_total",
+			"fieldtype": "Currency",
+			"label": "Grand Total",
+			"read_only": 1
+		},
+		{
+			"fieldname": "remarks",
+			"fieldtype": "Text",
+			"label": "Remarks"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2024-01-01 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Pharma Management",
+	"name": "Pharma Sales Invoice",
+	"naming_rule": "By series",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"delete": 0,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Pharma Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1
+}

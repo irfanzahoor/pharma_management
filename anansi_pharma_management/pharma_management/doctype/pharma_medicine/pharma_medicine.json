@@ -1,0 +1,685 @@
+{
+	"actions": [],
+	"allow_import": 1,
+	"allow_rename": 1,
+	"autoname": "field:item_code",
+	"creation": "2024-01-01 00:00:00.000000",
+	"description": "A Pharmaceutical Product or Medicine that is bought, sold or kept in stock.",
+	"doctype": "DocType",
+	"document_type": "Setup",
+	"editable_grid": 1,
+	"engine": "InnoDB",
+	"field_order": [
+		"details",
+		"naming_series",
+		"item_code",
+		"item_name",
+		"item_group",
+		"stock_uom",
+		"column_break0",
+		"disabled",
+		"allow_alternative_item",
+		"is_stock_item",
+		"has_variants",
+		"opening_stock",
+		"valuation_rate",
+		"standard_rate",
+		"is_fixed_asset",
+		"auto_create_assets",
+		"is_grouped_asset",
+		"asset_category",
+		"asset_naming_series",
+		"over_delivery_receipt_allowance",
+		"over_billing_allowance",
+		"image",
+		"section_break_11",
+		"description",
+		"brand",
+		"unit_of_measure_conversion",
+		"uoms",
+		"dashboard_tab",
+		"inventory_section",
+		"inventory_settings_section",
+		"shelf_life_in_days",
+		"end_of_life",
+		"default_material_request_type",
+		"valuation_method",
+		"column_break1",
+		"warranty_period",
+		"weight_per_unit",
+		"weight_uom",
+		"allow_negative_stock",
+		"sb_barcodes",
+		"barcodes",
+		"reorder_section",
+		"reorder_levels",
+		"serial_nos_and_batches",
+		"has_batch_no",
+		"create_new_batch",
+		"batch_number_series",
+		"has_expiry_date",
+		"retain_sample",
+		"sample_quantity",
+		"column_break_37",
+		"has_serial_no",
+		"serial_no_series",
+		"variants_section",
+		"variant_of",
+		"variant_based_on",
+		"attributes",
+		"accounting",
+		"deferred_accounting_section",
+		"enable_deferred_expense",
+		"no_of_months_exp",
+		"column_break_9s9o",
+		"enable_deferred_revenue",
+		"no_of_months",
+		"section_break_avcp",
+		"item_defaults",
+		"purchasing_tab",
+		"purchase_uom",
+		"min_order_qty",
+		"safety_stock",
+		"is_purchase_item",
+		"purchase_details_cb",
+		"lead_time_days",
+		"last_purchase_rate",
+		"is_customer_provided_item",
+		"customer",
+		"supplier_details",
+		"delivered_by_supplier",
+		"column_break2",
+		"supplier_items",
+		"foreign_trade_details",
+		"country_of_origin",
+		"column_break_59",
+		"customs_tariff_number",
+		"sales_details",
+		"sales_uom",
+		"grant_commission",
+		"is_sales_item",
+		"column_break3",
+		"max_discount",
+		"customer_details",
+		"customer_items",
+		"item_tax_section_break",
+		"taxes",
+		"quality_tab",
+		"inspection_required_before_purchase",
+		"quality_inspection_template",
+		"inspection_required_before_delivery",
+		"manufacturing"
+	],
+	"fields": [
+		{
+			"fieldname": "details",
+			"fieldtype": "Tab Break",
+			"label": "Details"
+		},
+		{
+			"fieldname": "naming_series",
+			"fieldtype": "Select",
+			"label": "Series",
+			"options": "PHARMA-MED-.YYYY.-",
+			"reqd": 1,
+			"set_only_once": 1
+		},
+		{
+			"fieldname": "item_code",
+			"fieldtype": "Data",
+			"in_list_view": 1,
+			"label": "Medicine Code",
+			"reqd": 1,
+			"unique": 1
+		},
+		{
+			"fieldname": "item_name",
+			"fieldtype": "Data",
+			"in_list_view": 1,
+			"label": "Medicine Name",
+			"reqd": 1
+		},
+		{
+			"fieldname": "item_group",
+			"fieldtype": "Link",
+			"label": "Medicine Group",
+			"options": "Item Group",
+			"reqd": 1
+		},
+		{
+			"fieldname": "stock_uom",
+			"fieldtype": "Link",
+			"label": "Stock UOM",
+			"options": "UOM",
+			"reqd": 1
+		},
+		{
+			"fieldname": "column_break0",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "disabled",
+			"fieldtype": "Check",
+			"label": "Disabled"
+		},
+		{
+			"fieldname": "allow_alternative_item",
+			"fieldtype": "Check",
+			"label": "Allow Alternative Medicine"
+		},
+		{
+			"fieldname": "is_stock_item",
+			"fieldtype": "Check",
+			"default": 1,
+			"label": "Is Stock Medicine"
+		},
+		{
+			"fieldname": "has_variants",
+			"fieldtype": "Check",
+			"label": "Has Variants"
+		},
+		{
+			"fieldname": "opening_stock",
+			"fieldtype": "Float",
+			"label": "Opening Stock"
+		},
+		{
+			"fieldname": "valuation_rate",
+			"fieldtype": "Currency",
+			"label": "Valuation Rate",
+			"read_only": 1
+		},
+		{
+			"fieldname": "standard_rate",
+			"fieldtype": "Currency",
+			"label": "Standard Rate"
+		},
+		{
+			"fieldname": "is_fixed_asset",
+			"fieldtype": "Check",
+			"label": "Is Fixed Asset"
+		},
+		{
+			"fieldname": "auto_create_assets",
+			"fieldtype": "Check",
+			"label": "Auto Create Assets"
+		},
+		{
+			"fieldname": "is_grouped_asset",
+			"fieldtype": "Check",
+			"label": "Is Grouped Asset"
+		},
+		{
+			"fieldname": "asset_category",
+			"fieldtype": "Link",
+			"label": "Asset Category",
+			"options": "Asset Category"
+		},
+		{
+			"fieldname": "asset_naming_series",
+			"fieldtype": "Data",
+			"label": "Asset Naming Series"
+		},
+		{
+			"fieldname": "over_delivery_receipt_allowance",
+			"fieldtype": "Percent",
+			"label": "Over Delivery/Receipt Allowance (%)"
+		},
+		{
+			"fieldname": "over_billing_allowance",
+			"fieldtype": "Percent",
+			"label": "Over Billing Allowance (%)"
+		},
+		{
+			"fieldname": "image",
+			"fieldtype": "Attach Image",
+			"label": "Image"
+		},
+		{
+			"fieldname": "section_break_11",
+			"fieldtype": "Section Break",
+			"label": "Description"
+		},
+		{
+			"fieldname": "description",
+			"fieldtype": "Text Editor",
+			"label": "Description"
+		},
+		{
+			"fieldname": "brand",
+			"fieldtype": "Link",
+			"label": "Brand",
+			"options": "Brand"
+		},
+		{
+			"fieldname": "unit_of_measure_conversion",
+			"fieldtype": "Check",
+			"label": "Unit of Measure Conversion"
+		},
+		{
+			"fieldname": "uoms",
+			"fieldtype": "Table",
+			"label": "Units of Measure",
+			"options": "UOM Conversion Detail"
+		},
+		{
+			"fieldname": "dashboard_tab",
+			"fieldtype": "Tab Break",
+			"label": "Dashboard"
+		},
+		{
+			"fieldname": "inventory_section",
+			"fieldtype": "Section Break",
+			"label": "Inventory"
+		},
+		{
+			"fieldname": "inventory_settings_section",
+			"fieldtype": "Section Break",
+			"label": "Inventory Settings"
+		},
+		{
+			"fieldname": "shelf_life_in_days",
+			"fieldtype": "Int",
+			"label": "Shelf Life in Days (0 = No Expiry)"
+		},
+		{
+			"fieldname": "end_of_life",
+			"fieldtype": "Date",
+			"label": "End of Life"
+		},
+		{
+			"fieldname": "default_material_request_type",
+			"fieldtype": "Select",
+			"label": "Default Material Request Type",
+			"options": "Purchase\nMaterial Transfer\nMaterial Issue\nManufacture"
+		},
+		{
+			"fieldname": "valuation_method",
+			"fieldtype": "Select",
+			"label": "Valuation Method",
+			"options": "FIFO\nLIFO\nMoving Average"
+		},
+		{
+			"fieldname": "column_break1",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "warranty_period",
+			"fieldtype": "Int",
+			"label": "Warranty Period (Days)"
+		},
+		{
+			"fieldname": "weight_per_unit",
+			"fieldtype": "Float",
+			"label": "Weight Per Unit"
+		},
+		{
+			"fieldname": "weight_uom",
+			"fieldtype": "Link",
+			"label": "Weight UOM",
+			"options": "UOM"
+		},
+		{
+			"fieldname": "allow_negative_stock",
+			"fieldtype": "Check",
+			"label": "Allow Negative Stock"
+		},
+		{
+			"fieldname": "sb_barcodes",
+			"fieldtype": "Section Break",
+			"label": "Barcodes"
+		},
+		{
+			"fieldname": "barcodes",
+			"fieldtype": "Table",
+			"label": "Barcodes",
+			"options": "Item Barcode"
+		},
+		{
+			"fieldname": "reorder_section",
+			"fieldtype": "Section Break",
+			"label": "Reorder"
+		},
+		{
+			"fieldname": "reorder_levels",
+			"fieldtype": "Table",
+			"label": "Reorder Levels",
+			"options": "Item Reorder"
+		},
+		{
+			"fieldname": "serial_nos_and_batches",
+			"fieldtype": "Section Break",
+			"label": "Serial Nos and Batches"
+		},
+		{
+			"fieldname": "has_batch_no",
+			"fieldtype": "Check",
+			"label": "Has Batch No"
+		},
+		{
+			"fieldname": "create_new_batch",
+			"fieldtype": "Check",
+			"label": "Create New Batch"
+		},
+		{
+			"fieldname": "batch_number_series",
+			"fieldtype": "Data",
+			"label": "Batch Number Series"
+		},
+		{
+			"fieldname": "has_expiry_date",
+			"fieldtype": "Check",
+			"label": "Has Expiry Date"
+		},
+		{
+			"fieldname": "retain_sample",
+			"fieldtype": "Check",
+			"label": "Retain Sample"
+		},
+		{
+			"fieldname": "sample_quantity",
+			"fieldtype": "Float",
+			"label": "Sample Quantity"
+		},
+		{
+			"fieldname": "column_break_37",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "has_serial_no",
+			"fieldtype": "Check",
+			"label": "Has Serial No"
+		},
+		{
+			"fieldname": "serial_no_series",
+			"fieldtype": "Data",
+			"label": "Serial No Series"
+		},
+		{
+			"fieldname": "variants_section",
+			"fieldtype": "Section Break",
+			"label": "Variants"
+		},
+		{
+			"fieldname": "variant_of",
+			"fieldtype": "Link",
+			"label": "Variant Of",
+			"options": "Pharma Medicine"
+		},
+		{
+			"fieldname": "variant_based_on",
+			"fieldtype": "Select",
+			"label": "Variant Based On",
+			"options": "Item Attribute\nManufacturing"
+		},
+		{
+			"fieldname": "attributes",
+			"fieldtype": "Table",
+			"label": "Attributes",
+			"options": "Item Variant Attribute"
+		},
+		{
+			"fieldname": "accounting",
+			"fieldtype": "Tab Break",
+			"label": "Accounting"
+		},
+		{
+			"fieldname": "deferred_accounting_section",
+			"fieldtype": "Section Break",
+			"label": "Deferred Accounting"
+		},
+		{
+			"fieldname": "enable_deferred_expense",
+			"fieldtype": "Check",
+			"label": "Enable Deferred Expense"
+		},
+		{
+			"fieldname": "no_of_months_exp",
+			"fieldtype": "Int",
+			"label": "No of Months (Expense)"
+		},
+		{
+			"fieldname": "column_break_9s9o",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "enable_deferred_revenue",
+			"fieldtype": "Check",
+			"label": "Enable Deferred Revenue"
+		},
+		{
+			"fieldname": "no_of_months",
+			"fieldtype": "Int",
+			"label": "No of Months (Revenue)"
+		},
+		{
+			"fieldname": "section_break_avcp",
+			"fieldtype": "Section Break",
+			"label": "Item Defaults"
+		},
+		{
+			"fieldname": "item_defaults",
+			"fieldtype": "Table",
+			"label": "Medicine Defaults",
+			"options": "Item Default"
+		},
+		{
+			"fieldname": "purchasing_tab",
+			"fieldtype": "Tab Break",
+			"label": "Purchasing"
+		},
+		{
+			"fieldname": "purchase_uom",
+			"fieldtype": "Link",
+			"label": "Purchase UOM",
+			"options": "UOM"
+		},
+		{
+			"fieldname": "min_order_qty",
+			"fieldtype": "Float",
+			"label": "Min Order Qty"
+		},
+		{
+			"fieldname": "safety_stock",
+			"fieldtype": "Float",
+			"label": "Safety Stock"
+		},
+		{
+			"fieldname": "is_purchase_item",
+			"fieldtype": "Check",
+			"default": 1,
+			"label": "Is Purchase Medicine"
+		},
+		{
+			"fieldname": "purchase_details_cb",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "lead_time_days",
+			"fieldtype": "Int",
+			"label": "Lead Time (Days)"
+		},
+		{
+			"fieldname": "last_purchase_rate",
+			"fieldtype": "Currency",
+			"label": "Last Purchase Rate",
+			"read_only": 1
+		},
+		{
+			"fieldname": "is_customer_provided_item",
+			"fieldtype": "Check",
+			"label": "Is Customer Provided Medicine"
+		},
+		{
+			"fieldname": "customer",
+			"fieldtype": "Link",
+			"label": "Customer",
+			"options": "Customer"
+		},
+		{
+			"fieldname": "supplier_details",
+			"fieldtype": "Section Break",
+			"label": "Supplier Details"
+		},
+		{
+			"fieldname": "delivered_by_supplier",
+			"fieldtype": "Check",
+			"label": "Delivered By Supplier"
+		},
+		{
+			"fieldname": "column_break2",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "supplier_items",
+			"fieldtype": "Table",
+			"label": "Supplier Medicines",
+			"options": "Supplier Item"
+		},
+		{
+			"fieldname": "foreign_trade_details",
+			"fieldtype": "Section Break",
+			"label": "Foreign Trade Details"
+		},
+		{
+			"fieldname": "country_of_origin",
+			"fieldtype": "Link",
+			"label": "Country of Origin",
+			"options": "Country"
+		},
+		{
+			"fieldname": "column_break_59",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "customs_tariff_number",
+			"fieldtype": "Data",
+			"label": "Customs Tariff Number"
+		},
+		{
+			"fieldname": "sales_details",
+			"fieldtype": "Tab Break",
+			"label": "Sales"
+		},
+		{
+			"fieldname": "sales_uom",
+			"fieldtype": "Link",
+			"label": "Sales UOM",
+			"options": "UOM"
+		},
+		{
+			"fieldname": "grant_commission",
+			"fieldtype": "Check",
+			"label": "Grant Commission"
+		},
+		{
+			"fieldname": "is_sales_item",
+			"fieldtype": "Check",
+			"default": 1,
+			"label": "Is Sales Medicine"
+		},
+		{
+			"fieldname": "column_break3",
+			"fieldtype": "Column Break",
+			"label": ""
+		},
+		{
+			"fieldname": "max_discount",
+			"fieldtype": "Percent",
+			"label": "Max Discount (%)"
+		},
+		{
+			"fieldname": "customer_details",
+			"fieldtype": "Section Break",
+			"label": "Customer Details"
+		},
+		{
+			"fieldname": "customer_items",
+			"fieldtype": "Table",
+			"label": "Customer Medicines",
+			"options": "Customer Item"
+		},
+		{
+			"fieldname": "item_tax_section_break",
+			"fieldtype": "Section Break",
+			"label": "Taxes"
+		},
+		{
+			"fieldname": "taxes",
+			"fieldtype": "Table",
+			"label": "Taxes",
+			"options": "Item Tax"
+		},
+		{
+			"fieldname": "quality_tab",
+			"fieldtype": "Tab Break",
+			"label": "Quality"
+		},
+		{
+			"fieldname": "inspection_required_before_purchase",
+			"fieldtype": "Check",
+			"label": "Inspection Required Before Purchase"
+		},
+		{
+			"fieldname": "quality_inspection_template",
+			"fieldtype": "Link",
+			"label": "Quality Inspection Template",
+			"options": "Quality Inspection Template"
+		},
+		{
+			"fieldname": "inspection_required_before_delivery",
+			"fieldtype": "Check",
+			"label": "Inspection Required Before Delivery"
+		},
+		{
+			"fieldname": "manufacturing",
+			"fieldtype": "Tab Break",
+			"label": "Manufacturing"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2024-01-01 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Pharma Management",
+	"name": "Pharma Medicine",
+	"naming_rule": "By fieldname",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"delete": 0,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Pharma Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1
+}

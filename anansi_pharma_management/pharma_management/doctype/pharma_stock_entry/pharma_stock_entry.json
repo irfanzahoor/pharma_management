@@ -1,0 +1,137 @@
+{
+	"actions": [],
+	"allow_import": 1,
+	"autoname": "naming_series:",
+	"creation": "2024-01-01 00:00:00.000000",
+	"doctype": "DocType",
+	"document_type": "Document",
+	"engine": "InnoDB",
+	"field_order": [
+		"stock_entry_details_tab",
+		"naming_series",
+		"stock_entry_type",
+		"purpose",
+		"company",
+		"posting_date",
+		"posting_time",
+		"from_warehouse",
+		"to_warehouse",
+		"items_section",
+		"items",
+		"remarks"
+	],
+	"fields": [
+		{
+			"fieldname": "stock_entry_details_tab",
+			"fieldtype": "Tab Break",
+			"label": "Stock Entry Details"
+		},
+		{
+			"fieldname": "naming_series",
+			"fieldtype": "Select",
+			"label": "Series",
+			"options": "PHARMA-STE-.YYYY.-",
+			"reqd": 1,
+			"set_only_once": 1
+		},
+		{
+			"fieldname": "stock_entry_type",
+			"fieldtype": "Link",
+			"label": "Stock Entry Type",
+			"options": "Stock Entry Type",
+			"reqd": 1
+		},
+		{
+			"fieldname": "purpose",
+			"fieldtype": "Select",
+			"label": "Purpose",
+			"options": "Material Issue\nMaterial Receipt\nMaterial Transfer\nManufacture\nRepack",
+			"reqd": 1
+		},
+		{
+			"fieldname": "company",
+			"fieldtype": "Link",
+			"label": "Company",
+			"options": "Company",
+			"reqd": 1
+		},
+		{
+			"fieldname": "posting_date",
+			"fieldtype": "Date",
+			"label": "Posting Date",
+			"reqd": 1
+		},
+		{
+			"fieldname": "posting_time",
+			"fieldtype": "Time",
+			"label": "Posting Time",
+			"reqd": 1
+		},
+		{
+			"fieldname": "from_warehouse",
+			"fieldtype": "Link",
+			"label": "From Warehouse",
+			"options": "Warehouse"
+		},
+		{
+			"fieldname": "to_warehouse",
+			"fieldtype": "Link",
+			"label": "To Warehouse",
+			"options": "Warehouse"
+		},
+		{
+			"fieldname": "items_section",
+			"fieldtype": "Section Break",
+			"label": "Items"
+		},
+		{
+			"fieldname": "items",
+			"fieldtype": "Table",
+			"label": "Items",
+			"options": "Stock Entry Detail"
+		},
+		{
+			"fieldname": "remarks",
+			"fieldtype": "Text",
+			"label": "Remarks"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2024-01-01 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Pharma Management",
+	"name": "Pharma Stock Entry",
+	"naming_rule": "By series",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"delete": 0,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Pharma Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1
+}

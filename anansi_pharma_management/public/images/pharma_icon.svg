@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="28" fill="white" stroke="#2c3e50" stroke-width="2"/>
+  
+  <!-- Pill shape -->
+  <g fill="#3498db">
+    <!-- Left half of pill -->
+    <circle cx="22" cy="32" r="4"/>
+    <!-- Right half of pill -->
+    <circle cx="42" cy="32" r="4"/>
+    <!-- Connect the two halves -->
+    <rect x="26" y="28" width="16" height="8"/>
+  </g>
+  
+  <!-- Medical cross -->
+  <g fill="white">
+    <!-- Vertical line -->
+    <rect x="30" y="26" width="4" height="12"/>
+    <!-- Horizontal line -->
+    <rect x="26" y="30" width="12" height="4"/>
+  </g>
+</svg>

@@ -1,0 +1,260 @@
+{
+ "charts": [],
+ "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Pharmaceutical Management System\", \"level\": 4, \"col\": 12}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Medicine Management\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Sales & Orders\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Inventory & Batch\", \"col\": 4}}]",
+ "creation": "2025-10-24 11:57:48.732893",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "/assets/anansi_pharma_management/images/pharma_icon.png",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Pharma Management",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Medicine Management",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Medicines",
+   "link_count": 0,
+   "link_to": "Pharma Medicine",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Doctors",
+   "link_count": 0,
+   "link_to": "Doctor",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Prescriptions",
+   "link_count": 0,
+   "link_to": "Prescription",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales & Orders",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Orders",
+   "link_count": 0,
+   "link_to": "Pharma Sales Order",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Orders",
+   "link_count": 0,
+   "link_to": "Pharma Purchase Order",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoices",
+   "link_count": 0,
+   "link_to": "Pharma Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Invoices",
+   "link_count": 0,
+   "link_to": "Pharma Purchase Invoice",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quotations",
+   "link_count": 0,
+   "link_to": "Pharma Quotation",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pharma Sales",
+   "link_count": 0,
+   "link_to": "Pharma Sale",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Inventory & Batch",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Entries",
+   "link_count": 0,
+   "link_to": "Pharma Stock Entry",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Material Requests",
+   "link_count": 0,
+   "link_to": "Pharma Material Request",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pharma Batches",
+   "link_count": 0,
+   "link_to": "Pharma Batch",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-10-24 12:41:07.394709",
+ "modified_by": "Administrator",
+ "module": "Pharma Management",
+ "name": "Pharma Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 9.0,
+ "shortcuts": [
+  {
+   "color": "#FF6B6B",
+   "icon": "pill",
+   "label": "Medicines",
+   "type": "DocType"
+  },
+  {
+   "color": "#4ECDC4",
+   "icon": "user-md",
+   "label": "Doctors",
+   "type": "DocType"
+  },
+  {
+   "color": "#45B7D1",
+   "icon": "file-medical",
+   "label": "Prescriptions",
+   "type": "DocType"
+  },
+  {
+   "color": "#96CEB4",
+   "icon": "boxes",
+   "label": "Batches",
+   "type": "DocType"
+  },
+  {
+   "color": "#FFEAA7",
+   "icon": "shopping-cart",
+   "label": "Sales Orders",
+   "type": "DocType"
+  },
+  {
+   "color": "#DDA0DD",
+   "icon": "truck",
+   "label": "Purchase Orders",
+   "type": "DocType"
+  },
+  {
+   "color": "#98D8C8",
+   "icon": "file-invoice",
+   "label": "Sales Invoices",
+   "type": "DocType"
+  },
+  {
+   "color": "#F7DC6F",
+   "icon": "file-invoice-dollar",
+   "label": "Purchase Invoices",
+   "type": "DocType"
+  },
+  {
+   "color": "#BB8FCE",
+   "icon": "exchange-alt",
+   "label": "Stock Entries",
+   "type": "DocType"
+  },
+  {
+   "color": "#85C1E9",
+   "icon": "clipboard-list",
+   "label": "Material Requests",
+   "type": "DocType"
+  },
+  {
+   "color": "#F8C471",
+   "icon": "file-contract",
+   "label": "Quotations",
+   "type": "DocType"
+  },
+  {
+   "color": "#82E0AA",
+   "icon": "chart-line",
+   "label": "Pharma Sales",
+   "type": "DocType"
+  }
+ ],
+ "title": "Pharma Management"
+}

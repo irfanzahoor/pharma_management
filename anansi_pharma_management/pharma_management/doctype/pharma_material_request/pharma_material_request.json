@@ -1,0 +1,145 @@
+{
+	"actions": [],
+	"allow_import": 1,
+	"autoname": "naming_series:",
+	"creation": "2024-01-01 00:00:00.000000",
+	"doctype": "DocType",
+	"document_type": "Document",
+	"engine": "InnoDB",
+	"field_order": [
+		"material_request_details_tab",
+		"naming_series",
+		"material_request_type",
+		"company",
+		"transaction_date",
+		"schedule_date",
+		"pharma_section_break_material_request",
+		"request_type",
+		"urgency_level",
+		"pharma_column_break_material_request",
+		"department",
+		"items_section",
+		"items",
+		"remarks"
+	],
+	"fields": [
+		{
+			"fieldname": "material_request_details_tab",
+			"fieldtype": "Tab Break",
+			"label": "Material Request Details"
+		},
+		{
+			"fieldname": "naming_series",
+			"fieldtype": "Select",
+			"label": "Series",
+			"options": "PHARMA-MAT-.YYYY.-",
+			"reqd": 1,
+			"set_only_once": 1
+		},
+		{
+			"fieldname": "material_request_type",
+			"fieldtype": "Link",
+			"label": "Material Request Type",
+			"options": "Material Request Type",
+			"reqd": 1
+		},
+		{
+			"fieldname": "company",
+			"fieldtype": "Link",
+			"label": "Company",
+			"options": "Company",
+			"reqd": 1
+		},
+		{
+			"fieldname": "transaction_date",
+			"fieldtype": "Date",
+			"label": "Transaction Date",
+			"reqd": 1
+		},
+		{
+			"fieldname": "schedule_date",
+			"fieldtype": "Date",
+			"label": "Schedule Date"
+		},
+		{
+			"fieldname": "pharma_section_break_material_request",
+			"fieldtype": "Section Break",
+			"label": "Pharmaceutical Information"
+		},
+		{
+			"fieldname": "request_type",
+			"fieldtype": "Select",
+			"label": "Request Type",
+			"options": "Purchase\nMaterial Transfer\nMaterial Issue\nManufacture"
+		},
+		{
+			"fieldname": "urgency_level",
+			"fieldtype": "Select",
+			"label": "Urgency Level",
+			"options": "Low\nMedium\nHigh\nCritical"
+		},
+		{
+			"fieldname": "pharma_column_break_material_request",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "department",
+			"fieldtype": "Data",
+			"label": "Department"
+		},
+		{
+			"fieldname": "items_section",
+			"fieldtype": "Section Break",
+			"label": "Items"
+		},
+		{
+			"fieldname": "items",
+			"fieldtype": "Table",
+			"label": "Items",
+			"options": "Material Request Item"
+		},
+		{
+			"fieldname": "remarks",
+			"fieldtype": "Text",
+			"label": "Remarks"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2024-01-01 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Pharma Management",
+	"name": "Pharma Material Request",
+	"naming_rule": "By series",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"delete": 0,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Pharma Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1
+}

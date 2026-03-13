@@ -1,0 +1,688 @@
+[
+	{
+		"doctype": "Custom Field",
+		"fieldname": "is_medicine",
+		"label": "Is Medicine",
+		"fieldtype": "Check",
+		"insert_after": "item_group",
+		"dt": "Item",
+		"description": "Check if this item is a medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "salt_composition",
+		"label": "Salt Composition",
+		"fieldtype": "Data",
+		"insert_after": "is_medicine",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Active salt composition of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "dosage_form",
+		"label": "Dosage Form",
+		"fieldtype": "Select",
+		"insert_after": "salt_composition",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"options": "Tablet\nSyrup\nInjection\nCapsule\nOintment\nDrops\nPowder\nOther",
+		"description": "Form of the medicine dosage"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "strength",
+		"label": "Strength",
+		"fieldtype": "Data",
+		"insert_after": "dosage_form",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Strength/concentration of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "prescription_required",
+		"label": "Prescription Required",
+		"fieldtype": "Check",
+		"insert_after": "strength",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Whether prescription is required for this medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "medicine_category",
+		"label": "Medicine Category",
+		"fieldtype": "Select",
+		"insert_after": "prescription_required",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"options": "Tablet\nSyrup\nInjection\nCapsule\nOintment\nDrops\nPowder\nOther",
+		"description": "Category of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "expiry_date",
+		"label": "Expiry Date",
+		"fieldtype": "Date",
+		"insert_after": "medicine_category",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Expiry date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "manufacturer",
+		"label": "Manufacturer",
+		"fieldtype": "Link",
+		"insert_after": "expiry_date",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"options": "Supplier",
+		"description": "Manufacturer of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "manufacturer",
+		"dt": "Item",
+		"depends_on": "is_medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "batch_number",
+		"label": "Batch Number",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Batch number of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "mfg_date",
+		"label": "Manufacturing Date",
+		"fieldtype": "Date",
+		"insert_after": "batch_number",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Manufacturing date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "mfg_date",
+		"dt": "Item",
+		"depends_on": "is_medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "storage_conditions",
+		"label": "Storage Conditions",
+		"fieldtype": "Data",
+		"insert_after": "pharma_column_break",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Storage conditions for the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "drug_interactions",
+		"label": "Drug Interactions",
+		"fieldtype": "Text",
+		"insert_after": "storage_conditions",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Known drug interactions"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "side_effects",
+		"label": "Side Effects",
+		"fieldtype": "Text",
+		"insert_after": "drug_interactions",
+		"dt": "Item",
+		"depends_on": "is_medicine",
+		"description": "Known side effects"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_sales",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Sales Order",
+		"description": "Pharmaceutical specific information for sales orders"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "prescription_number",
+		"label": "Prescription Number",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_sales",
+		"dt": "Sales Order",
+		"description": "Prescription number for pharmaceutical sales"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "doctor_name",
+		"label": "Doctor Name",
+		"fieldtype": "Data",
+		"insert_after": "prescription_number",
+		"dt": "Sales Order",
+		"description": "Name of the prescribing doctor"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "patient_name",
+		"label": "Patient Name",
+		"fieldtype": "Data",
+		"insert_after": "doctor_name",
+		"dt": "Sales Order",
+		"description": "Name of the patient"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_sales",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "patient_name",
+		"dt": "Sales Order"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "prescription_date",
+		"label": "Prescription Date",
+		"fieldtype": "Date",
+		"insert_after": "pharma_column_break_sales",
+		"dt": "Sales Order",
+		"description": "Date of the prescription"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharmacy_license",
+		"label": "Pharmacy License",
+		"fieldtype": "Data",
+		"insert_after": "prescription_date",
+		"dt": "Sales Order",
+		"description": "Pharmacy license number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_purchase",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Purchase Order",
+		"description": "Pharmaceutical specific information for purchase orders"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "supplier_license",
+		"label": "Supplier License",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_purchase",
+		"dt": "Purchase Order",
+		"description": "Pharmaceutical supplier license number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "batch_certificate",
+		"label": "Batch Certificate",
+		"fieldtype": "Data",
+		"insert_after": "supplier_license",
+		"dt": "Purchase Order",
+		"description": "Batch certificate number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "quality_certificate",
+		"label": "Quality Certificate",
+		"fieldtype": "Data",
+		"insert_after": "batch_certificate",
+		"dt": "Purchase Order",
+		"description": "Quality certificate number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_purchase",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "quality_certificate",
+		"dt": "Purchase Order"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "import_license",
+		"label": "Import License",
+		"fieldtype": "Data",
+		"insert_after": "pharma_column_break_purchase",
+		"dt": "Purchase Order",
+		"description": "Import license number for pharmaceutical products"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "cold_chain_required",
+		"label": "Cold Chain Required",
+		"fieldtype": "Check",
+		"insert_after": "import_license",
+		"dt": "Purchase Order",
+		"description": "Whether cold chain storage is required"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_sales_invoice",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Sales Invoice",
+		"description": "Pharmaceutical specific information for sales invoices"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "prescription_number_invoice",
+		"label": "Prescription Number",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_sales_invoice",
+		"dt": "Sales Invoice",
+		"description": "Prescription number for pharmaceutical sales invoice"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "doctor_license",
+		"label": "Doctor License",
+		"fieldtype": "Data",
+		"insert_after": "prescription_number_invoice",
+		"dt": "Sales Invoice",
+		"description": "Doctor's medical license number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_purchase_invoice",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Purchase Invoice",
+		"description": "Pharmaceutical specific information for purchase invoices"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "supplier_license_invoice",
+		"label": "Supplier License",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_purchase_invoice",
+		"dt": "Purchase Invoice",
+		"description": "Pharmaceutical supplier license number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "batch_certificate_invoice",
+		"label": "Batch Certificate",
+		"fieldtype": "Data",
+		"insert_after": "supplier_license_invoice",
+		"dt": "Purchase Invoice",
+		"description": "Batch certificate number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_quotation",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Quotation",
+		"description": "Pharmaceutical specific information for quotations"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "quotation_type",
+		"label": "Quotation Type",
+		"fieldtype": "Select",
+		"insert_after": "pharma_section_break_quotation",
+		"dt": "Quotation",
+		"options": "General\nPrescription\nBulk Order\nTender",
+		"description": "Type of pharmaceutical quotation"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "validity_period",
+		"label": "Validity Period (Days)",
+		"fieldtype": "Int",
+		"insert_after": "quotation_type",
+		"dt": "Quotation",
+		"description": "Validity period of the quotation in days"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_quotation",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "validity_period",
+		"dt": "Quotation"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "delivery_terms",
+		"label": "Delivery Terms",
+		"fieldtype": "Data",
+		"insert_after": "pharma_column_break_quotation",
+		"dt": "Quotation",
+		"description": "Delivery terms for pharmaceutical products"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "storage_requirements",
+		"label": "Storage Requirements",
+		"fieldtype": "Data",
+		"insert_after": "delivery_terms",
+		"dt": "Quotation",
+		"description": "Storage requirements for pharmaceutical products"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_sales_order_item",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "rate",
+		"dt": "Sales Order Item",
+		"description": "Pharmaceutical specific information for sales order items"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "batch_number_sales",
+		"label": "Batch Number",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_sales_order_item",
+		"dt": "Sales Order Item",
+		"description": "Batch number of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "expiry_date_sales",
+		"label": "Expiry Date",
+		"fieldtype": "Date",
+		"insert_after": "batch_number_sales",
+		"dt": "Sales Order Item",
+		"description": "Expiry date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "mfg_date_sales",
+		"label": "Manufacturing Date",
+		"fieldtype": "Date",
+		"insert_after": "expiry_date_sales",
+		"dt": "Sales Order Item",
+		"description": "Manufacturing date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_sales_order_item",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "mfg_date_sales",
+		"dt": "Sales Order Item"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "prescription_required_item",
+		"label": "Prescription Required",
+		"fieldtype": "Check",
+		"insert_after": "pharma_column_break_sales_order_item",
+		"dt": "Sales Order Item",
+		"description": "Whether prescription is required for this item"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "dosage_form_item",
+		"label": "Dosage Form",
+		"fieldtype": "Data",
+		"insert_after": "prescription_required_item",
+		"dt": "Sales Order Item",
+		"description": "Dosage form of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "strength_item",
+		"label": "Strength",
+		"fieldtype": "Data",
+		"insert_after": "dosage_form_item",
+		"dt": "Sales Order Item",
+		"description": "Strength of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_purchase_order_item",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "rate",
+		"dt": "Purchase Order Item",
+		"description": "Pharmaceutical specific information for purchase order items"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "batch_number_purchase",
+		"label": "Batch Number",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_purchase_order_item",
+		"dt": "Purchase Order Item",
+		"description": "Batch number of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "expiry_date_purchase",
+		"label": "Expiry Date",
+		"fieldtype": "Date",
+		"insert_after": "batch_number_purchase",
+		"dt": "Purchase Order Item",
+		"description": "Expiry date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "mfg_date_purchase",
+		"label": "Manufacturing Date",
+		"fieldtype": "Date",
+		"insert_after": "expiry_date_purchase",
+		"dt": "Purchase Order Item",
+		"description": "Manufacturing date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_purchase_order_item",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "mfg_date_purchase",
+		"dt": "Purchase Order Item"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "quality_certificate_item",
+		"label": "Quality Certificate",
+		"fieldtype": "Data",
+		"insert_after": "pharma_column_break_purchase_order_item",
+		"dt": "Purchase Order Item",
+		"description": "Quality certificate number"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "cold_chain_item",
+		"label": "Cold Chain Required",
+		"fieldtype": "Check",
+		"insert_after": "quality_certificate_item",
+		"dt": "Purchase Order Item",
+		"description": "Whether cold chain storage is required"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "storage_temp",
+		"label": "Storage Temperature",
+		"fieldtype": "Data",
+		"insert_after": "cold_chain_item",
+		"dt": "Purchase Order Item",
+		"description": "Required storage temperature"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_material_request",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Material Request",
+		"description": "Pharmaceutical specific information for material requests"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "request_type",
+		"label": "Request Type",
+		"fieldtype": "Select",
+		"insert_after": "pharma_section_break_material_request",
+		"dt": "Material Request",
+		"options": "Purchase\nMaterial Transfer\nMaterial Issue\nManufacture",
+		"description": "Type of material request"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "urgency_level",
+		"label": "Urgency Level",
+		"fieldtype": "Select",
+		"insert_after": "request_type",
+		"dt": "Material Request",
+		"options": "Low\nMedium\nHigh\nCritical",
+		"description": "Urgency level of the material request"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_material_request",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "urgency_level",
+		"dt": "Material Request"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "department",
+		"label": "Department",
+		"fieldtype": "Data",
+		"insert_after": "pharma_column_break_material_request",
+		"dt": "Material Request",
+		"description": "Department requesting the materials"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_material_request_item",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "rate",
+		"dt": "Material Request Item",
+		"description": "Pharmaceutical specific information for material request items"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "batch_number_material_request",
+		"label": "Batch Number",
+		"fieldtype": "Data",
+		"insert_after": "pharma_section_break_material_request_item",
+		"dt": "Material Request Item",
+		"description": "Batch number of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "expiry_date_material_request",
+		"label": "Expiry Date",
+		"fieldtype": "Date",
+		"insert_after": "batch_number_material_request",
+		"dt": "Material Request Item",
+		"description": "Expiry date of the medicine"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_material_request_item",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "expiry_date_material_request",
+		"dt": "Material Request Item"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "storage_conditions_material_request",
+		"label": "Storage Conditions",
+		"fieldtype": "Data",
+		"insert_after": "pharma_column_break_material_request_item",
+		"dt": "Material Request Item",
+		"description": "Storage conditions required"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_delivery_note",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Delivery Note",
+		"description": "Pharmaceutical specific information for delivery notes"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "delivery_type",
+		"label": "Delivery Type",
+		"fieldtype": "Select",
+		"insert_after": "pharma_section_break_delivery_note",
+		"dt": "Delivery Note",
+		"options": "Standard\nCold Chain\nControlled Substance\nEmergency",
+		"description": "Type of pharmaceutical delivery"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_delivery_note",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "delivery_type",
+		"dt": "Delivery Note"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "delivery_instructions",
+		"label": "Delivery Instructions",
+		"fieldtype": "Text",
+		"insert_after": "pharma_column_break_delivery_note",
+		"dt": "Delivery Note",
+		"description": "Special delivery instructions for pharmaceutical products"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_section_break_purchase_receipt",
+		"label": "Pharmaceutical Information",
+		"fieldtype": "Section Break",
+		"insert_after": "items",
+		"dt": "Purchase Receipt",
+		"description": "Pharmaceutical specific information for purchase receipts"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "receipt_type",
+		"label": "Receipt Type",
+		"fieldtype": "Select",
+		"insert_after": "pharma_section_break_purchase_receipt",
+		"dt": "Purchase Receipt",
+		"options": "Standard\nCold Chain\nControlled Substance\nImport",
+		"description": "Type of pharmaceutical receipt"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "pharma_column_break_purchase_receipt",
+		"label": "",
+		"fieldtype": "Column Break",
+		"insert_after": "receipt_type",
+		"dt": "Purchase Receipt"
+	},
+	{
+		"doctype": "Custom Field",
+		"fieldname": "quality_check_required",
+		"label": "Quality Check Required",
+		"fieldtype": "Check",
+		"insert_after": "pharma_column_break_purchase_receipt",
+		"dt": "Purchase Receipt",
+		"description": "Whether quality check is required for pharmaceutical products"
+	}
+]

@@ -1,0 +1,14 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.txt
+include *.py
+recursive-include anansi_pharma_management *.py
+recursive-include anansi_pharma_management *.json
+recursive-include anansi_pharma_management *.js
+recursive-include anansi_pharma_management *.md
+recursive-include anansi_pharma_management *.txt
+recursive-exclude anansi_pharma_management *.pyc
+recursive-exclude anansi_pharma_management __pycache__
+recursive-exclude anansi_pharma_management *.pyo
